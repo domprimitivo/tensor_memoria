@@ -75,7 +75,6 @@ This code and its underlying mathematical proofs are released under the **MIT Li
 > **Important Architectural Note for Industrial Deployment:**
 
 * **What this repository provides**: The raw mathematical equations, proofs, and open algorithms for the Profinite Memory Tensor ($\mathcal{M}$). Applying this equation directly to particles, fluids, or organizational flows generates vast amounts of unstructured data.
-* **What the Commercial System provides**: Operating on this non-linear complexity requires **Data Acquisition, Cleaning & Structuring**, the **7 Cantor Inverse KPIs** (Permeability, TR Tension, Suture, Return to Ground, Stagnation, Phase Rupture, Resonance), and the **Three Brothers Control Loop** (Short, Medium, Long) integrated into the **Ágora Level 1 Prudential Navigation Platform**.
 
 To learn more about industrial deployment, commercial licensing, or the Ágora Level 1 Software Platform, refer to the documentation or contact the authors.
 Antonio García Poujol. 2026
