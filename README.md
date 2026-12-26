@@ -13,7 +13,7 @@ This repository provides the open-source implementation and empirical validation
 
 ---
 
-## 💥 The Core Problem: Arrhenius Collapse & Arrow-of-Time Blindness
+## 💥 The Core Problem: Arrhenius Collapse & Arrow direction Blindness
 
 When non-linear feedback and autocatalytic loops dominate, classical models fail in two fundamental ways:
 1. **Error Explosion**: Arrhenius regressions trained on pre-ignition data extrapolate to non-linear transition zones with a **51.10% relative error** (RMSE $0.5272$), suffering a **5,110x performance degradation factor**.
